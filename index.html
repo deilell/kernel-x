@@ -1,1 +1,234 @@
-<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Kernel-X · Roblox 强制高画质客户端</title><meta name="description" content="Kernel-X 是 Roblox 平台的强制高画质客户端，限时免费。解锁最高图形设置、帧率与光影增强。下个版本起收费。"><meta name="theme-color" content="#000000"><style>*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}:root{--bg:#000;--fg:#f0f0f0;--muted:#777;--border:rgba(255,255,255,.08);--font:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}body{font-family:var(--font);background:var(--bg);color:var(--fg);font-weight:300;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;padding:max(1.5rem,env(safe-area-inset-top)) 1.25rem max(1.5rem,env(safe-area-inset-bottom))}.hero{width:100%;max-width:420px;display:flex;flex-direction:column;gap:1.25rem;margin:auto 0;text-align:center}.badge{display:inline-flex;align-items:center;justify-content:center;padding:.3rem .9rem;border-radius:100px;border:1px solid rgba(255,255,255,.25);font-size:.7rem;letter-spacing:.04em;color:#fff;margin:0 auto;width:fit-content}h1{font-size:clamp(2.2rem,11vw,3rem);font-weight:600;line-height:1.1;letter-spacing:-.04em;color:#fff}h1 span{color:#888}.intro{font-size:.9rem;color:var(--muted);line-height:1.7;max-width:360px;margin:0 auto}.intro strong{color:#e0e0e0;font-weight:500}.notice{display:flex;flex-direction:column;gap:.35rem;padding:.9rem 1rem;border-radius:14px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.03);text-align:left}.notice-title{font-size:.8rem;font-weight:600;color:#fff;letter-spacing:.02em}.notice-desc{font-size:.75rem;color:var(--muted);line-height:1.6}.notice-desc strong{color:#e0e0e0;font-weight:500}.features{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;width:100%}.feature{border:1px solid var(--border);border-radius:12px;padding:.85rem .75rem;text-align:left}.feature h3{font-size:.8rem;font-weight:600;color:#e8e8e8;margin-bottom:.25rem}.feature p{font-size:.68rem;color:var(--muted);line-height:1.5}.cta{display:flex;flex-direction:column;gap:.6rem;margin-top:.5rem}.cta a{font-size:1.1rem;font-weight:600;text-decoration:none;padding:1rem;border-radius:100px;background:#fff;color:#000;display:block;transition:opacity .2s}.cta a:active{opacity:.7}@media(max-width:340px){.features{grid-template-columns:1fr}}::-webkit-scrollbar{width:4px}::-webkit-scrollbar-track{background:#000}::-webkit-scrollbar-thumb{background:#222;border-radius:10px}</style></head><body><main class="hero"><div class="badge">限时免费</div><h1>Kernel-X<br><span>Roblox 强制高画质</span></h1><p class="intro">绕过 Roblox 客户端画质限制，<strong>强制开启最高图形设置</strong>。解锁帧率、增强光影、降低渲染延迟。</p><div class="notice"><div class="notice-title">限免说明</div><div class="notice-desc">当前版本 <strong>完全免费</strong>，所有功能无限制使用。<strong>下个版本起将转为付费</strong>，届时免费版将保留基础画质解锁功能。</div></div><div class="features"><div class="feature"><h3>强制高画质</h3><p>绕过画质检测，强制最高图形设置。</p></div><div class="feature"><h3>帧率解锁</h3><p>移除 60 FPS 限制，支持 240 FPS+。</p></div><div class="feature"><h3>光影增强</h3><p>HDR 映射、环境光遮蔽与反射。</p></div><div class="feature"><h3>安全轻量</h3><p>独立运行，不修改 Roblox 核心文件。</p></div></div><div class="cta"><a href="http://v.begem.cn/down.php/4bb347d83811120b86dbe047005163eb.apk" target="_blank">Roblox.apk</a></div></main></body></html>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Kernel-X · Roblox 强制高画质客户端</title>
+  <meta name="description" content="Kernel-X 是 Roblox 平台的强制高画质客户端，限时免费。解锁最高图形设置、帧率与光影增强。下个版本起收费。">
+  <meta name="theme-color" content="#000000">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    :root {
+      --bg: #000;
+      --fg: #f0f0f0;
+      --muted: #777;
+      --border: rgba(255, 255, 255, 0.08);
+      --font: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--fg);
+      font-weight: 300;
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: max(1.5rem, env(safe-area-inset-top)) 1.25rem max(1.5rem, env(safe-area-inset-bottom));
+    }
+
+    .hero {
+      width: 100%;
+      max-width: 420px;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      margin: auto 0;
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.3rem 0.9rem;
+      border-radius: 100px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      font-size: 0.7rem;
+      letter-spacing: 0.04em;
+      color: #fff;
+      margin: 0 auto;
+      width: fit-content;
+    }
+
+    h1 {
+      font-size: clamp(2.2rem, 11vw, 3rem);
+      font-weight: 600;
+      line-height: 1.1;
+      letter-spacing: -0.04em;
+      color: #fff;
+    }
+
+    h1 span {
+      color: #888;
+    }
+
+    .intro {
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.7;
+      max-width: 360px;
+      margin: 0 auto;
+    }
+
+    .intro strong {
+      color: #e0e0e0;
+      font-weight: 500;
+    }
+
+    .notice {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      padding: 0.9rem 1rem;
+      border-radius: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.03);
+      text-align: left;
+    }
+
+    .notice-title {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #fff;
+      letter-spacing: 0.02em;
+    }
+
+    .notice-desc {
+      font-size: 0.75rem;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .notice-desc strong {
+      color: #e0e0e0;
+      font-weight: 500;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.6rem;
+      width: 100%;
+    }
+
+    .feature {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 0.85rem 0.75rem;
+      text-align: left;
+    }
+
+    .feature h3 {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #e8e8e8;
+      margin-bottom: 0.25rem;
+    }
+
+    .feature p {
+      font-size: 0.68rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .cta {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+      margin-top: 0.5rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.95rem 1.5rem;
+      border-radius: 100px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: none;
+      font-family: var(--font);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      background: transparent;
+      color: var(--fg);
+      min-height: 48px;
+      transition: background 0.2s ease;
+    }
+
+    .btn:active {
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .btn.primary {
+      background: #fff;
+      color: #000;
+      border-color: #fff;
+    }
+
+    .btn.primary:active {
+      background: #d0d0d0;
+      border-color: #d0d0d0;
+    }
+
+    @media (max-width: 340px) {
+      .features { grid-template-columns: 1fr; }
+    }
+
+    ::-webkit-scrollbar { width: 4px; }
+    ::-webkit-scrollbar-track { background: #000; }
+    ::-webkit-scrollbar-thumb { background: #222; border-radius: 10px; }
+  </style>
+</head>
+<body>
+
+  <main class="hero">
+    <div class="badge">限时免费</div>
+
+    <h1>Kernel-X<br><span>Roblox 强制高画质</span></h1>
+
+    <p class="intro">
+      绕过 Roblox 客户端画质限制，<strong>强制开启最高图形设置</strong>。解锁帧率、增强光影、降低渲染延迟。
+    </p>
+
+    <div class="notice">
+      <div class="notice-title">限免说明</div>
+      <div class="notice-desc">
+        当前版本 <strong>完全免费</strong>，所有功能无限制使用。<strong>下个版本起将转为付费</strong>，届时免费版将保留基础画质解锁功能。
+      </div>
+    </div>
+
+    <div class="features">
+      <div class="feature">
+        <h3>强制高画质</h3>
+        <p>绕过画质检测，强制最高图形设置。</p>
+      </div>
+      <div class="feature">
+        <h3>帧率解锁</h3>
+        <p>移除 60 FPS 限制，支持 240 FPS+。</p>
+      </div>
+      <div class="feature">
+        <h3>光影增强</h3>
+        <p>HDR 映射、环境光遮蔽与反射。</p>
+      </div>
+      <div class="feature">
+        <h3>安全轻量</h3>
+        <p>独立运行，不修改 Roblox 核心文件。</p>
+      </div>
+    </div>
+
+    <div class="cta">
+      <a href="https://filemirage.com/file/vyej8l4y" class="btn primary">Download Kernel-X.apk</a>
+    </div>
+  </main>
+
+</body>
+</html>
